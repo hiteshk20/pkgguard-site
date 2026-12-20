@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PkgGuard — Open-Source Package Security Auditor</title>
+  <style>
+    body{font-family:system-ui,sans-serif;max-width:740px;margin:40px auto;padding:0 16px;line-height:1.6;color:#0f172a}
+    h1,h2{color:#065f46} code{background:#f1f5f9;padding:2px 6px;border-radius:4px}
+  </style>
+</head>
+<body>
+  <h1>PkgGuard MCP</h1>
+  <p>Verify open-source packages (npm, PyPI, Cargo, Go, Maven, NuGet, RubyGems) for live OSV CVEs, nonexistent/hallucinated package names, OpenSSF Scorecards, and SPDX licenses.</p>
+
+  <h2 id="privacy">Privacy Policy</h2>
+  <p><strong>Data Collected:</strong> PkgGuard requires no login and collects no personal data, accounts, or conversation history. Only the package ecosystem, package name, and optional version string sent in a tool call are processed.</p>
+  <p><strong>Purpose &amp; Recipients:</strong> Package identifiers are queried against public open-source registries (<code>api.osv.dev</code>, <code>api.deps.dev</code>, <code>registry.npmjs.org</code>, <code>pypi.org</code>) strictly to return security and metadata audits.</p>
+  <p><strong>Retention:</strong> Public package metadata responses are cached in Cloudflare D1 for 10 minutes to 24 hours to reduce upstream load. No user-identifiable logs are retained.</p>
+
+  <h2 id="terms">Terms of Use</h2>
+  <p>PkgGuard is provided "as is" for informational security auditing using public open-source databases. Always verify critical production dependencies independently before deployment.</p>
+
+  <h2 id="support">Support</h2>
+  <p>Report bugs or questions via GitHub Issues on this repository or email: <code>official.anantum@gmail.com</code></p>
+</body>
+</html>
