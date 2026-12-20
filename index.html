@@ -3,15 +3,46 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>PkgGuard — Open-Source Package Security Auditor</title>
+  <title>PkgGuard — Open-Source Package Security MCP</title>
   <style>
-    body{font-family:system-ui,sans-serif;max-width:740px;margin:40px auto;padding:0 16px;line-height:1.6;color:#0f172a}
-    h1,h2{color:#065f46} code{background:#f1f5f9;padding:2px 6px;border-radius:4px}
+    body{font-family:system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 16px;line-height:1.6;color:#0f172a}
+    h1,h2{color:#065f46}
+    .box{background:#f1f5f9;border:1px solid #cbd5e1;border-radius:8px;padding:14px 16px;margin:16px 0;overflow-x:auto}
+    code{background:#e2e8f0;padding:2px 6px;border-radius:4px;font-size:0.95em}
+    pre{margin:0;white-space:pre-wrap;word-break:break-all}
+    .badge{display:inline-block;background:#d1fae5;color:#065f46;font-weight:600;padding:3px 10px;border-radius:999px;font-size:0.85em}
   </style>
 </head>
 <body>
-  <h1>PkgGuard MCP</h1>
-  <p>Verify open-source packages (npm, PyPI, Cargo, Go, Maven, NuGet, RubyGems) for live OSV CVEs, nonexistent/hallucinated package names, OpenSSF Scorecards, and SPDX licenses.</p>
+  <span class="badge">Free &bull; Zero-Auth &bull; Remote MCP</span>
+  <h1>PkgGuard</h1>
+  <p>Verify real open-source packages (<strong>npm, PyPI, Cargo, Go, Maven, NuGet, RubyGems</strong>) before installing—catching live OSV CVEs, hallucinated/nonexistent package names (slopsquatting), 72-hour supply-chain cooldowns, OpenSSF Scorecards, and SPDX licenses.</p>
+
+  <h2>Connect in 10 Seconds (No Login Required)</h2>
+  <div class="box">
+    <strong>Remote MCP Server URL (Streamable HTTP):</strong><br />
+    <code>https://pkgguard-mcp.hitesh-kumar-code.workers.dev/mcp</code>
+  </div>
+
+  <ul>
+    <li><strong>ChatGPT:</strong> Open <em>chatgpt.com/plugins</em> &rarr; click <strong>+</strong> &rarr; <strong>Add custom MCP server</strong> &rarr; paste the URL above &rarr; Authentication: <strong>None</strong> &rarr; Create.</li>
+    <li><strong>Cursor / Claude / MCP Clients:</strong> Add this to your MCP config:</li>
+  </ul>
+  <div class="box"><pre>{
+  "mcpServers": {
+    "pkgguard": {
+      "type": "streamable-http",
+      "url": "https://pkgguard-mcp.hitesh-kumar-code.workers.dev/mcp"
+    }
+  }
+}</pre></div>
+
+  <h2>Try These Prompts</h2>
+  <ul>
+    <li><em>"Audit axios version 1.14.0 on npm for CVEs, license, and Scorecard."</em></li>
+    <li><em>"Compare zod, valibot, and arktype on npm side by side."</em></li>
+    <li><em>"Check if super-fast-ai-router-9999 exists on npm before I install it."</em></li>
+  </ul>
 
   <h2 id="privacy">Privacy Policy</h2>
   <p><strong>Data Collected:</strong> PkgGuard requires no login and collects no personal data, accounts, or conversation history. Only the package ecosystem, package name, and optional version string sent in a tool call are processed.</p>
@@ -22,6 +53,6 @@
   <p>PkgGuard is provided "as is" for informational security auditing using public open-source databases. Always verify critical production dependencies independently before deployment.</p>
 
   <h2 id="support">Support</h2>
-  <p>Report bugs or questions via GitHub Issues on this repository or email: <code>official.anantum@gmail.com</code></p>
+  <p>Report bugs or questions via GitHub Issues on this repository or email: <code>YOUR_CONTACT_EMAIL@example.com</code></p>
 </body>
 </html>
